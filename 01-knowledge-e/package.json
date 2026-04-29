@@ -1,0 +1,21 @@
+{
+  "name": "01-knowledge-e",
+  "version": "1.0.0",
+  "description": "지식채널 e 스타일 쇼츠 - 1만 시간의 법칙",
+  "scripts": {
+    "start": "remotion studio",
+    "render": "remotion render src/index.ts KnowledgeE out/knowledge-e.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.0",
+    "@remotion/google-fonts": "^4.0.0",
+    "remotion": "^4.0.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "typescript": "^5.4.0"
+  }
+}
